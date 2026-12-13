@@ -1,0 +1,3 @@
+9010	Jugador
+7680	JOSE
+5630	NEL
